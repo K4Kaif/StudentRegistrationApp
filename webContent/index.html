@@ -1,0 +1,32 @@
+<!--
+  This is the FIRST page the user sees in the browser.
+  Simple explanation: yeh ek form hai jisme naam aur email daal ke
+  "Add Student" button dabate hain. Form data seedha AddStudentServlet
+  ko bhej deta hai (method="post" action="add").
+-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+<body style="font-family: Arial; margin: 40px;">
+
+    <h2>Add a New Student</h2>
+
+    <!-- action="add" means: jab submit dabaoge, browser AddStudentServlet ko call karega -->
+    <form action="add" method="post">
+        <label>Name: </label>
+        <input type="text" name="name" required><br><br>
+
+        <label>Email: </label>
+        <input type="email" name="email" required><br><br>
+
+        <button type="submit">Add Student</button>
+    </form>
+
+    <br>
+    <!-- This link goes to ViewServlet, which shows the list of all students -->
+    <a href="view">View All Students</a>
+
+</body>
+</html>
